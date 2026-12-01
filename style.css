@@ -1,3 +1,321 @@
+
+/* =====================================
+   01 - IDENTIDADE VISUAL
+===================================== */
+
+:root {
+    --fundo: #101713;
+    --painel: #19231e;
+    --painel-claro: #202d26;
+    --verde: #9be15d;
+    --verde-escuro: #72b83f;
+    --texto: #edf5ee;
+    --texto-secundario: #9aaca0;
+    --borda: #304037;
+    --vermelho: #f16b6b;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
 body {
-    background-color: red;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: var(--fundo);
+    color: var(--texto);
+    min-height: 100vh;
+}
+
+
+/* =====================================
+   02 - MENU SUPERIOR
+===================================== */
+
+nav {
+    min-height: 75px;
+    background: #19231e;
+    border-bottom: 1px solid var(--borda);
+    padding: 18px 5%;
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+nav a {
+    color: var(--texto-secundario);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.25s;
+}
+
+nav a:hover {
+    color: var(--verde);
+}
+
+nav form {
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+nav span {
+    color: var(--verde);
+    font-size: 14px;
+    font-weight: bold;
+}
+
+
+/* =====================================
+   03 - ÁREA PRINCIPAL
+===================================== */
+
+main {
+    width: 92%;
+    max-width: 1350px;
+    margin: 45px auto;
+    padding: 35px;
+    background: var(--painel);
+    border: 1px solid var(--borda);
+    border-radius: 15px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.18);
+}
+
+
+/* =====================================
+   04 - TÍTULOS
+===================================== */
+
+h1 {
+    color: var(--verde);
+    font-size: 30px;
+    font-weight: 700;
+    letter-spacing: -0.8px;
+    margin-bottom: 30px;
+}
+
+h2 {
+    color: var(--texto);
+    font-size: 21px;
+    margin-bottom: 25px;
+}
+
+
+/* =====================================
+   05 - TABELA
+===================================== */
+
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    margin-top: 25px;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+th {
+    background: #25342b;
+    color: var(--verde);
+    text-align: left;
+    padding: 19px 16px;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+}
+
+td {
+    padding: 19px 16px;
+    border-bottom: 1px solid var(--borda);
+    color: #dce8df;
+    font-size: 14px;
+}
+
+tr {
+    background: var(--painel);
+    transition: 0.2s;
+}
+
+tr:hover {
+    background: var(--painel-claro);
+}
+
+tr:last-child td {
+    border-bottom: none;
+}
+
+
+/* =====================================
+   06 - ESTOQUE BAIXO
+===================================== */
+
+tr.baixo {
+    background: #30201f;
+}
+
+tr.baixo td {
+    color: #ffaaaa;
+}
+
+tr.baixo:hover {
+    background: #402624;
+}
+
+
+/* =====================================
+   07 - BOTÕES DE AÇÃO
+===================================== */
+
+.acoes {
+    white-space: nowrap;
+}
+
+.acoes a {
+    display: inline-block;
+    padding: 9px 13px;
+    margin: 3px;
+    background: #304b38;
+    color: var(--verde);
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: bold;
+    transition: 0.25s;
+}
+
+.acoes a:hover {
+    background: var(--verde);
+    color: #142016;
+}
+
+.acoes form {
+    display: inline-block;
+}
+
+button {
+    border: none;
+    padding: 10px 15px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+button.perigo,
+nav button {
+    background: #482726;
+    color: #ff9999;
+}
+
+button.perigo:hover,
+nav button:hover {
+    background: var(--vermelho);
+    color: white;
+}
+
+
+/* =====================================
+   08 - FORMULÁRIOS
+===================================== */
+
+input,
+select,
+textarea {
+    background: #111b15;
+    border: 1px solid var(--borda);
+    color: var(--texto);
+    padding: 13px;
+    border-radius: 7px;
+    font-size: 14px;
+    margin: 6px 0;
+    outline: none;
+    transition: 0.25s;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: var(--verde);
+    box-shadow: 0 0 0 3px rgba(155, 225, 93, 0.10);
+}
+
+
+/* =====================================
+   09 - AVISOS
+===================================== */
+
+.aviso {
+    padding: 15px 18px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    background: #263c2c;
+    color: var(--verde);
+    border-left: 4px solid var(--verde);
+}
+
+.aviso.erro {
+    background: #402624;
+    color: #ffaaaa;
+    border-left-color: var(--vermelho);
+}
+
+
+/* =====================================
+   10 - LINKS
+===================================== */
+
+main a {
+    color: var(--verde);
+    text-decoration: none;
+}
+
+main a:hover {
+    text-decoration: underline;
+}
+
+
+/* =====================================
+   11 - RODAPÉ
+===================================== */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: var(--texto-secundario);
+    font-size: 12px;
+    border-top: 1px solid var(--borda);
+}
+
+
+/* =====================================
+   12 - RESPONSIVIDADE
+===================================== */
+
+@media (max-width: 768px) {
+
+    nav {
+        flex-wrap: wrap;
+        gap: 18px;
+    }
+
+    nav form {
+        margin-left: 0;
+    }
+
+    main {
+        width: 96%;
+        padding: 18px;
+        overflow-x: auto;
+    }
+
+    table {
+        min-width: 700px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
 }
